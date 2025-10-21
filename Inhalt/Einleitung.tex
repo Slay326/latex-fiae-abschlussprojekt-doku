@@ -5,40 +5,112 @@
 
 \subsection{Projektumfeld} 
 \label{sec:Projektumfeld}
-\begin{itemize}
-	\item Kurze Vorstellung des Ausbildungsbetriebs (Geschäftsfeld, Mitarbeiterzahl \usw)
-	\item Wer ist Auftraggeber/Kunde des Projekts?
-\end{itemize}
+
+Mein Abschlussprojekt habe ich bei der \textbf{HUMAN Gesellschaft für Biochemica und Diagnostica mbH} durchgeführt. 
+Das Unternehmen hat seinen Hauptsitz in Wiesbaden und einen weiteren Standort in Magdeburg. 
+HUMAN ist ein international tätiger Anbieter im Bereich der In-Vitro-Diagnostik und beschäftigt über 400 Mitarbeitende weltweit. 
+Das Unternehmen entwickelt, produziert und vertreibt Analysegeräte sowie Reagenzien für medizinische Labore. 
+
+Ich bin Teil der IT-Abteilung, die für den Betrieb, die Weiterentwicklung und die Integration der internen Softwarelösungen zuständig ist. 
+Ein zentrales System ist dabei die Eigenentwicklung \textbf{HPC Redux}, ein auf \textbf{ASP.NET (.NET 10)} und \textbf{Blazor} basierender Print-Client, 
+der innerhalb des Unternehmens für die Erstellung, Verwaltung und Ausgabe von Dokumenten eingesetzt wird. 
+Das System läuft containerisiert in einer \textbf{Docker}-Umgebung und nutzt eine \textbf{PostgreSQL}-Datenbank zur Verwaltung der Dokumentendaten. 
+
+Das Projekt wurde von der IT-Leitung in Abstimmung mit der Finanzabteilung beauftragt, 
+da die neue Funktion zur Erstellung von E-Rechnungen nach dem ZUGFeRD-Standard in erster Linie im Rechnungswesen eingesetzt werden soll. 
+Künftig sollen damit rechtssichere und standardkonforme E-Rechnungen direkt über HPC Redux erstellt und bereitgestellt werden können.
 
 
 \subsection{Projektziel} 
 \label{sec:Projektziel}
-\begin{itemize}
-	\item Worum geht es eigentlich?
-	\item Was soll erreicht werden?
-\end{itemize}
+
+Ziel meines Abschlussprojekts ist es, den bestehenden Print-Client \textbf{HPC Redux} um die Möglichkeit zur Erstellung von 
+\textbf{E-Rechnungen nach dem ZUGFeRD-Standard} zu erweitern. 
+Damit soll die bisher rein PDF-basierte Rechnungslegung an die aktuellen gesetzlichen Anforderungen angepasst 
+und gleichzeitig der interne Prozess zur Dokumentenerzeugung modernisiert werden.
+
+Im Rahmen des Projekts implementiere ich eine Funktion, mit der strukturierte Rechnungsdaten im XML-Format 
+nach der ZUGFeRD-Spezifikation erzeugt und in ein \textbf{PDF/A-3}-Dokument eingebettet werden können. 
+Dadurch wird jede Rechnung sowohl für Menschen lesbar als auch maschinell auswertbar. 
+Die Integration erfolgt direkt in HPC Redux, sodass die Nutzerinnen und Nutzer keine separate Anwendung benötigen 
+und der bestehende Workflow erhalten bleibt.
+
+
+Am Ende des Projekts soll eine Lösung entstehen, die es ermöglicht, rechtssichere und standardkonforme E-Rechnungen 
+automatisiert zu erstellen, intern zu archivieren und an Geschäftspartner zu übermitteln. 
+Der Fokus liegt dabei auf dem \textbf{B2B-Bereich}, insbesondere im internationalen Austausch mit Kunden und Partnern, 
+da dieser für HUMAN den größten Anteil der Rechnungsprozesse ausmacht.
 
 
 \subsection{Projektbegründung} 
 \label{sec:Projektbegruendung}
-\begin{itemize}
-	\item Warum ist das Projekt sinnvoll (\zB Kosten- oder Zeitersparnis, weniger Fehler)?
-	\item Was ist die Motivation hinter dem Projekt?
-\end{itemize}
+
+Seit dem 01.01.2025 sind Unternehmen in Deutschland gesetzlich dazu verpflichtet, elektronische Rechnungen empfangen zu können. 
+Auch im B2B-Bereich gewinnt die elektronische Rechnungsstellung zunehmend an Bedeutung, da viele Geschäftspartner den Austausch von Rechnungen 
+im strukturierten XML-Format bereits voraussetzen. In internationalen Geschäftsbeziehungen wird dieser Standard ebenfalls immer häufiger genutzt, 
+um Rechnungsdaten automatisiert weiterverarbeiten zu können.
+
+Bisher werden Rechnungen bei HUMAN ausschließlich als einfache PDF-Dokumente erzeugt und versendet. 
+Diese Form der Rechnungslegung erfüllt zwar die bisherigen Anforderungen, bietet aber keine Möglichkeit der automatisierten Verarbeitung 
+durch Empfänger oder nachgelagerte Systeme. Zudem entspricht sie langfristig nicht mehr den gesetzlichen Vorgaben, 
+die eine elektronische und strukturierte Rechnungsübermittlung fordern.
+
+Durch die Erweiterung von \textbf{HPC Redux} um die Funktion zur Erstellung von \textbf{ZUGFeRD}-konformen E-Rechnungen 
+wird dieser Prozess digitalisiert und zukunftssicher gestaltet. 
+Damit kann das Unternehmen Rechnungen nicht nur visuell, sondern auch in strukturierter Form bereitstellen, 
+was den manuellen Aufwand reduziert, Fehlerquellen minimiert und die Datenqualität deutlich verbessert. 
+Langfristig führt dies zu einer effizienteren Rechnungsverarbeitung, einer höheren Prozesssicherheit 
+und zu einer besseren Kompatibilität mit nationalen und internationalen Geschäftspartnern.
+
+\subsubsection*{Gesetzliche Rahmenbedingungen}
+Seit dem 01.01.2025 besteht in Deutschland die gesetzliche Pflicht, elektronische Rechnungen empfangen zu können. 
+Diese Anforderung wird durch bestehende Systeme bei HUMAN bereits erfüllt. 
+Die Verpflichtung zur Ausstellung von E-Rechnungen betrifft derzeit ausschließlich den inländischen B2B-Verkehr 
+und wird schrittweise bis 2028 vollständig eingeführt. 
+Da HUMAN nahezu ausschließlich internationale B2B-Umsätze erzielt, ist das Unternehmen aktuell 
+nicht unmittelbar von der Ausstellungspflicht betroffen.
+
+Trotzdem ist die Einführung einer ZUGFeRD-konformen E-Rechnungsfunktion in HPC Redux ein sinnvoller 
+und strategisch wichtiger Schritt. 
+Sie stellt sicher, dass HUMAN frühzeitig auf zukünftige gesetzliche Entwicklungen vorbereitet ist 
+und auch im internationalen Umfeld mit Geschäftspartnern kompatibel bleibt, 
+in dem elektronische Rechnungsformate bereits heute zunehmend zum Standard werden.
 
 
 \subsection{Projektschnittstellen} 
 \label{sec:Projektschnittstellen}
-\begin{itemize}
-	\item Mit welchen anderen Systemen interagiert die Anwendung (technische Schnittstellen)?
-	\item Wer genehmigt das Projekt \bzw stellt Mittel zur Verfügung? 
-	\item Wer sind die Benutzer der Anwendung?
-	\item Wem muss das Ergebnis präsentiert werden?
-\end{itemize}
+
+Das neue Modul zur Erstellung von E-Rechnungen wird direkt in die bestehende Anwendung \textbf{HPC Redux} integriert. 
+Die zur Rechnungsstellung benötigten Daten stammen aus dem internen System \textbf{Reflector}, 
+das wiederum Informationen aus dem ERP-System aufbereitet und an HPC Redux übergibt. 
+Mein Modul greift auf diese bereits vorhandenen Datenstrukturen zu, bereitet sie im ZUGFeRD-Format auf 
+und fügt die erzeugte XML-Datei anschließend in das zugehörige PDF/A-3-Dokument ein.
+
+Für die Einbettung der XML-Datei plane ich den Einsatz der bestehenden PDF-Bibliothek \textbf{PDFsharp}, 
+die auch bisher für die PDF-Erzeugung innerhalb von HPC Redux verwendet wird. 
+Die fertigen E-Rechnungen werden wie gewohnt im internen Ablagesystem gespeichert, 
+sodass sich für die Anwenderinnen und Anwender keine Änderungen im täglichen Arbeitsablauf ergeben.
+
+Die Abnahme des Projekts erfolgt durch die \textbf{IT-Leitung} in Zusammenarbeit mit der \textbf{Finanzabteilung}, 
+da diese das neue Feature künftig im operativen Rechnungsprozess einsetzen wird. 
+Zusätzlich wird die \textbf{Exportabwicklung} in die Testphase einbezogen, 
+um sicherzustellen, dass die erzeugten E-Rechnungen technisch korrekt übermittelt werden können.
 
 
 \subsection{Projektabgrenzung} 
 \label{sec:Projektabgrenzung}
-\begin{itemize}
-	\item Was ist explizit nicht Teil des Projekts (\insb bei Teilprojekten)?
-\end{itemize}
+
+Im Rahmen meines Projekts konzentriere ich mich ausschließlich auf die Implementierung der Funktion zur Erstellung von 
+ZUGFeRD-konformen E-Rechnungen innerhalb von \textbf{HPC Redux}. 
+Der Fokus liegt dabei auf der Generierung der strukturierten XML-Datei und der Einbettung in ein PDF/A-3-Dokument. 
+Ziel ist es, eine stabile und funktionsfähige Grundlage zu schaffen, die sich in den bestehenden Rechnungsprozess integrieren lässt.
+
+Nicht Bestandteil des Projekts ist die Entwicklung einer zentralen Schnittstelle zum ERP-System oder zu externen Behördenportalen. 
+Ebenfalls außerhalb des Projektumfangs liegen die Implementierung weiterer E-Rechnungsstandards wie \textbf{XRechnung} 
+sowie mögliche Anbindungen an internationale Clearing- oder Peppol-Plattformen. 
+Auch die Anpassung oder Erweiterung der bestehenden Datenhaltung im ERP-System gehört nicht zum Aufgabenbereich.
+
+Darüber hinaus ist keine umfassende Migration historischer Rechnungsdaten vorgesehen. 
+Das Projekt beschränkt sich auf die technische Erweiterung von HPC Redux, 
+sodass neu erstellte Rechnungen künftig im ZUGFeRD-Format ausgegeben werden können, 
+während bestehende Dokumente unverändert bleiben.

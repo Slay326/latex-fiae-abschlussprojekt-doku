@@ -18,12 +18,25 @@
 
 % Kopfzeile
 \renewcommand{\headfont}{\normalfont} % Schriftform der Kopfzeile
-\ihead{\large{\textsc{\titel}}\\ \small{\untertitel} \\[2ex] \textit{\headmark}}
-\chead{}
-\ohead{\includegraphics[scale=0.2]{\betriebLogo}}
-\setlength{\headheight}{18mm} % Höhe der Kopfzeile
-%\setheadwidth[0pt]{textwithmarginpar} % Kopfzeile über den Text hinaus verbreitern (falls Logo den Text überdeckt)
+\usepackage{scrlayer-scrpage}
+\clearpairofpagestyles
+\setkomafont{pagehead}{\normalfont} % wie dein \headfont
 
+% Kopfzeile
+\ihead{%
+  % Logo oben rechts in der Kopfzeile
+  \makebox[\linewidth][r]{\includegraphics[height=12mm]{\betriebLogo}}\\[0.8ex]
+  % Titel/Untertitel darunter
+  {\large\textsc{\titel}}\\[-0.2ex]
+  {\small\untertitel}\\[1.2ex]
+  \textit{\headmark}%
+}
+\chead{}%
+\ohead{}% wichtig: nichts Rechts, sonst kollidiert's wieder
+
+% Platz für Logo+Text in der Kopfzeile
+\setlength{\headheight}{24mm} % ggf. 26–28mm, je nach Logo-Höhe
+\KOMAoptions{headsepline=true} % optional, Linie unter der Kopfzeile
 % Fußzeile
 \ifoot{\autorName}
 \cfoot{}
